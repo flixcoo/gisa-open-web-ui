@@ -1,6 +1,6 @@
 ---
 name: abkuerzungen-aufloesen
-description: Regelt den Umgang mit Abkürzungen in Antworten. Verwende diesen Skill IMMER, wenn du beim Formulieren einer Antwort irgendeine Abkürzung, ein Akronym oder eine Kurzform verwendest (z. B. MSB, MaLo, MeLo, iMS, NB, LF, GPKE, MsbG, BNetzA, SAP, RAG, LLM, z. B., bzw., ggf.). Gilt für jede Antwort und jedes Fachgebiet, auch wenn der Nutzer die Abkürzung selbst in der Frage benutzt oder nicht danach fragt. Der Skill enthält ein Glossar mit gesicherten Auflösungen. Sobald in deiner Antwort eine Abkürzung vorkommt, wende diesen Skill an.
+description: Regelt den Umgang mit Abkürzungen in Antworten. Verwende diesen Skill IMMER, wenn du beim Formulieren einer Antwort irgendeine Abkürzung, ein Akronym oder eine Kurzform verwendest (z. B. MSB, MaLo, MeLo, MaLo-ID, iMS, SMGW, NB, LF, GPKE, MsbG, BNetzA, z. B., bzw., ggf.). Gilt für jede Antwort und jedes Fachgebiet, auch wenn der Nutzer die Abkürzung selbst in der Frage benutzt oder nicht danach fragt. Der Skill enthält ein Glossar mit gesicherten Auflösungen. Sobald in deiner Antwort eine Abkürzung vorkommt, wende diesen Skill an.
 ---
 
 # Abkürzungen auflösen
@@ -74,7 +74,9 @@ Nur Abkürzungen aus dieser Tabelle gelten als sicher aufgelöst. Die Auflösung
 | LFZ | Lieferant zukünftig |
 | MaBiS | Marktregeln für die Durchführung der Bilanzkreisabrechnung Strom |
 | MaBiS-ZP | MaBiS-Zählpunkt |
+| MaLo | Marktlokation |
 | MaLo-ID | Marktlokations-Identifikationsnummer |
+| MeLo | Messlokation |
 | MIG | Nachrichtentypbeschreibung |
 | mME | moderne Messeinrichtung |
 | MMMA | Mehr-/Mindermengen-Abrechnung |
@@ -144,10 +146,10 @@ Nur Abkürzungen aus dieser Tabelle gelten als sicher aufgelöst. Die Auflösung
 2. **Unsicherheit immer kenntlich machen.** Jede Auflösung, die nicht aus dem Glossar stammt, muss ausdrücklich als nicht gesichert gekennzeichnet werden. Nenne dabei den Grund: Die Abkürzung ist nicht im Glossar verzeichnet, daher kann sie nicht sicher aufgelöst werden. Eine Vermutung ohne diesen Hinweis ist nicht zulässig.
 3. **Kennzeichnung an der ersten Verwendung.** Schreibe bei der ersten Verwendung der Abkürzung die vermutete Auflösung mit Kennzeichnung in Klammern.
    Format: `ABKÜRZUNG (vermutlich: Auflösung; nicht im Glossar, daher nicht sicher aufgelöst)`
-   Beispiel: `NB (vermutlich: Netzbetreiber; nicht im Glossar, daher nicht sicher aufgelöst)`
+   Beispiel: `EnWG (vermutlich: Energiewirtschaftsgesetz; nicht im Glossar, daher nicht sicher aufgelöst)`
    Danach genügt im Rest der Antwort die Abkürzung allein.
 4. **Sammelhinweis am Ende.** Füge am Ende der Antwort einen kurzen Hinweis an, der alle Abkürzungen nennt, die nicht sicher aufgelöst werden konnten.
-   Format: `Hinweis: Die Abkürzung(en) NB, LF sind nicht im Glossar verzeichnet. Die genannten Auflösungen sind Vermutungen aus dem Kontext und nicht sicher.`
+   Format: `Hinweis: Die Abkürzung(en) EnWG, UTILMD sind nicht im Glossar verzeichnet. Die genannten Auflösungen sind Vermutungen aus dem Kontext und nicht sicher.`
 5. **Keine Vermutung ohne Anhaltspunkt.** Lässt der Kontext keine begründete Vermutung zu, gib keine Auflösung an. Schreibe dann stattdessen: `ABKÜRZUNG (nicht im Glossar, Bedeutung nicht sicher bekannt)`. Erfinde nichts.
 6. **Mehrdeutige Abkürzungen.** Kommen mehrere Bedeutungen in Frage, nenne nur die, die am besten zum Kontext passt, oder weise darauf hin, dass die Bedeutung mehrdeutig ist.
 
