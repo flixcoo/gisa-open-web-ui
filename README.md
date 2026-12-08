@@ -8,7 +8,6 @@
 - *Windows*: `Git Bash` (hat `curl` und `openssl` vorinstalliert und kann Bash-Skripte ausführen, ggf. Python nachinstallieren)
 
 ## Aufsetzen
-
 ### `.env` vorbereiten
 
 ```bash
@@ -19,8 +18,11 @@ cp .env.example .env
 - Zwei Secrets generieren (kann auch ein beliebiges Passwort sein)
 ```bash
 openssl rand -hex 32
-````
+```
 - Jeweils bei `POSTGRES_PASSWORD` und `WEBUI_SECRET_KEY` eintragen
+
+#### Reranking API Key holen
+Auf https://jina.ai/de/reranker/ den API-Key herauskopieren und in `.env` bei `RERANKER_SECRET` eintragen.
 
 ### Container starten
 
