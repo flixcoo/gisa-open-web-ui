@@ -13,17 +13,17 @@ Nur Abkürzungen aus dieser Tabelle gelten als sicher aufgelöst. Die Auflösung
 
 | Abkürzung | Auflösung |
 | --- | --- |
-| AAÜZ | Ausfallarbeitsüberführungszeitreihe [3] |
+| AAÜZ | Ausfallarbeitsüberführungszeitreihe |
 | AB | Anlagenbetreiber |
 | AD | Aktivitätsdiagramm |
 | AHB | Anwendungshandbuch |
 | AN | Anschlussnutzer |
-| ANB | Anschlussnetzbetreiber [3] |
-| anfNB | anfordernder Netzbetreiber (bei Redispatch-Maßnahmen) [3] |
+| ANB | Anschlussnetzbetreiber |
+| anfNB | anfordernder Netzbetreiber (bei Redispatch-Maßnahmen) |
 | ANN | Anschlussnehmer |
-| anwNB | anweisender Netzbetreiber (bei Redispatch-Maßnahmen) [3] |
+| anwNB | anweisender Netzbetreiber (bei Redispatch-Maßnahmen) |
 | APERAK | Application Error and Acknowledgement Message |
-| API-Webdienst | Schnittstelle zum hochautomatisierten Datenaustausch über Webdienste (Maschine-zu-Maschine) [1] |
+| API-Webdienst | Schnittstelle zum hochautomatisierten Datenaustausch über Webdienste (Maschine-zu-Maschine) |
 | BAS | Bilanzkreisabweichungssaldo |
 | BDEW | BDEW Bundesverband der Energie- und Wasserwirtschaft e.V. |
 | BG | Bilanzierungsgebiet |
@@ -40,24 +40,24 @@ Nur Abkürzungen aus dieser Tabelle gelten als sicher aufgelöst. Die Auflösung
 | CONTRL | Control Message |
 | DBA | Differenzbilanzaggregat (Differenzzeitreihe) |
 | DV | Direktvermarktung |
-| DV-Pflicht | Direktvermarktungspflicht [1] |
+| DV-Pflicht | Direktvermarktungspflicht |
 | DZÜ | Deltazeitreihenübertrag |
 | E/G | Ersatz-/Grundversorger bzw. Ersatz-/Grundversorgung |
 | EEG | Erneuerbare-Energien-Gesetz |
 | EDIFACT | Electronic Data Interchange for Administration, Commerce and Transport |
 | EIC | Energy Identification Code |
-| EIV | Einsatzverantwortlicher [3] |
+| EIV | Einsatzverantwortlicher |
 | ESA | Energieserviceanbieter des Anschlussnutzers |
 | EZ | Erzeuger |
-| EZA | Erzeugungsanlage [6] |
-| FP | Fahrplan [3] |
+| EZA | Erzeugungsanlage |
+| FP | Fahrplan |
 | FPE | Fahrplanexport (Fahrplanentnahmesumme) |
 | FPI | Fahrplanimport (Fahrplaneinspeisesumme) |
 | gMSB | grundzuständiger Messstellenbetreiber i. S. d. § 2 Nr. 4 MsbG |
 | GPKE | Geschäftsprozesse zur Kundenbelieferung mit Elektrizität |
 | HS | Hochspannung |
 | HöS | Höchstspannung |
-| ID | Identifikationsnummer [1] / Identifikation [2][3] |
+| ID | Identifikationsnummer / Identifikation |
 | iMS | Intelligentes Messsystem |
 | JVP | Jahresverbrauchsprognose |
 | KBKA | Korrekturbilanzkreisabrechnung (Bilanzkreisabrechnung zum Ende des 8. Monats) |
@@ -65,21 +65,21 @@ Nur Abkürzungen aus dieser Tabelle gelten als sicher aufgelöst. Die Auflösung
 | KWK | Kraft-Wärme-Kopplung |
 | KWKG | Kraft-Wärme-Kopplungsgesetz |
 | LF | Lieferant |
-| LF-AACL | Lieferantenausfallarbeitsclearingliste [3] |
-| LF-AASZR | Lieferantenausfallarbeitssummenzeitreihe [3] |
+| LF-AACL | Lieferantenausfallarbeitsclearingliste |
+| LF-AASZR | Lieferantenausfallarbeitssummenzeitreihe |
 | LF-CL | Lieferantenclearingliste |
 | LF-SZR | Lieferantensummenzeitreihe |
 | LFA | Lieferant alt |
 | LFN | Lieferant neu |
-| LFZ | Lieferant zukünftig [1][2][3] |
+| LFZ | Lieferant zukünftig |
 | MaBiS | Marktregeln für die Durchführung der Bilanzkreisabrechnung Strom |
 | MaBiS-ZP | MaBiS-Zählpunkt |
 | MaLo-ID | Marktlokations-Identifikationsnummer |
 | MIG | Nachrichtentypbeschreibung |
 | mME | moderne Messeinrichtung |
 | MMMA | Mehr-/Mindermengen-Abrechnung |
-| MP-ID | Marktpartner-Identifikationsnummer [1] |
-| MPES | Marktprozesse für erzeugende Marktlokationen (Strom) [4]; lt. GPKE 2024 nicht mehr separat anwendbar, Inhalte in GPKE überführt [1] |
+| MP-ID | Marktpartner-Identifikationsnummer |
+| MPES | Marktprozesse für erzeugende Marktlokationen (Strom); lt. GPKE 2024 nicht mehr separat anwendbar, Inhalte in GPKE überführt |
 | MS | Mittelspannung |
 | MSB | Messstellenbetreiber |
 | MSBA | Messstellenbetreiber alt |
@@ -95,24 +95,24 @@ Nur Abkürzungen aus dieser Tabelle gelten als sicher aufgelöst. Die Auflösung
 | NS | Niederspannung |
 | NZR | Netzzeitreihe |
 | POG | Preisobergrenze |
-| RD | Redispatch [3] |
+| RD | Redispatch |
 | RLM | Registrierende Leistungsmessung |
 | RZ | Regelzone |
 | SD | Sequenzdiagramm |
 | SEP | Standardeinspeiseprofil |
 | SLP | Standardlastprofil (inkl. temperaturabhängiger Lastprofile) |
 | SMGW | Smart-Meter-Gateway |
-| SR | Steuerbare Ressource [3] |
-| SR-ID | Steuerbare Ressource-Identifikationsnummer [1] |
+| SR | Steuerbare Ressource |
+| SR-ID | Steuerbare Ressource-Identifikationsnummer |
 | SRE | Überführungszeitreihe Sekundärregelleistung/Export |
 | SRI | Überführungszeitreihe Sekundärregelleistung/Import |
 | StromGVV | Stromgrundversorgungsverordnung |
-| StromNZV | Stromnetzzugangsverordnung [3][4] |
+| StromNZV | Stromnetzzugangsverordnung |
 | T | Tag (alle Werktage, Samstage, Sonntage, gesetzliche Feiertage) |
 | TEP | tagesparameterabhängiges Einspeiseprofil |
 | TLP | temperaturabhängiges Lastprofil |
-| TR | Technische Ressource [3] |
-| TR-ID | Technische Ressource-Identifikationsnummer [1] |
+| TR | Technische Ressource |
+| TR-ID | Technische Ressource-Identifikationsnummer |
 | UC | Use-Case |
 | ÜNB | Übertragungsnetzbetreiber |
 | ÜNB-DZR | Übertragungsnetzbetreiber-Deltazeitreihe |
@@ -121,9 +121,9 @@ Nur Abkürzungen aus dieser Tabelle gelten als sicher aufgelöst. Die Auflösung
 | VZR | Verlustzeitreihe |
 | WiM | Strom Wechselprozesse im Messwesen Strom |
 | wMSB | Messstellenbetreiber außerhalb der Grundzuständigkeit (§ 5 bzw. § 6 MsbG) |
-| WEA | Windenergieanlage [6] |
+| WEA | Windenergieanlage |
 | WT | Werktag (kein Samstag, Sonntag oder gesetzlicher Feiertag; 24.12. und 31.12. gelten als Feiertag) |
-| ZP | Zählpunkt [6] |
+| ZP | Zählpunkt |
 | ZPB | Zählpunktbezeichnung |
 | ZRT | Zeitreihentyp |
 
