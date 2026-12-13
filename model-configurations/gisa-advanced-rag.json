@@ -30,9 +30,9 @@
             "knowledge": [
                 {
                     "id": "6021c167-0590-4ff5-9774-a601ca4311d8",
-                    "name": "Test-Wissensbasis2",
+                    "name": "Wissensbasis-02",
                     "type": "collection",
-                    "description": "Enthält nur die Dokumente aus den Fragenkatalog-Materialien"
+                    "description": "Verbesserte Wissensbasis aus den Fragenkatalog-Materialien"
                 }
             ],
             "voice": null,

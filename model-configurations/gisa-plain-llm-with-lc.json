@@ -11,7 +11,7 @@
         "meta": {
             "profile_image_url": "/static/favicon.png",
             "background_image_url": null,
-            "description": "POC GISA Chatbot, hier reines LLM",
+            "description": "LLM mit Datei-Upload",
             "i18n": null,
             "capabilities": {
                 "file_context": true,

@@ -11,7 +11,7 @@
     "meta": {
       "profile_image_url": "/static/favicon.png",
       "background_image_url": null,
-      "description": null,
+      "description": "LLM mit Wissensspeicher",
       "i18n": null,
       "capabilities": {
         "file_context": true,
@@ -30,9 +30,9 @@
       "knowledge": [
         {
           "id": "87e79bec-fa12-49c4-b32a-e90cae10edf3",
-          "name": "Test-Wissenspeicher1",
+          "name": "Wissensbasis-01",
           "type": "collection",
-          "description": "Erster Test Wissensspeicher"
+          "description": "Wissensbasis aus den Fragenkatalog-Materialien"
         }
       ],
       "voice": null,
