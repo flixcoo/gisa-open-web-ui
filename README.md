@@ -8,6 +8,7 @@
 - *Windows*: `Git Bash` (hat `curl` und `openssl` vorinstalliert und kann Bash-Skripte ausführen, ggf. Python nachinstallieren)
 
 ## Aufsetzen
+
 ### `.env` vorbereiten
 
 ```bash
@@ -22,17 +23,10 @@ openssl rand -hex 32
 - Jeweils bei `POSTGRES_PASSWORD` und `WEBUI_SECRET_KEY` eintragen
 
 #### Reranking API Key holen
+
 Auf https://jina.ai/de/reranker/ den API-Key herauskopieren und in `.env` bei `RERANKER_SECRET` eintragen.
 
 ### Container starten
-
-#### API-Check durchführen
-
-```bash
-./check-api.sh
-````
-
-#### Container starten
 
 ```bash
 docker compose up -d
@@ -53,14 +47,15 @@ docker compose up -d
 - `+` wählen > PDF-Dateien hochladen
 - Die Wissensbasis kann dann über Eingeben von `#` referenziert und in die Anfrage mit einbezogen werden
 
-### Wissensbasis direkt in Anfragen inkludieren (optional)
+### Wissensbasis direkt in Anfragen inkludieren
 
 - Oben Links *Arbeitsbereich* > *Modelle* > *Erstellen* 
 - Modellname: Beliebig, z.B. "GISA Chatbot"
 - Basismodell: DeepSeek-V4-Flash-0731
 - Systemprompt: "Du bist Experte für die Marktkommunikation Strom. Antworte auf Deutsch. Nenne einen Nachrichtentyp oder Prüfidentifikator nur, wenn die Quelle ihn ausdrücklich für diesen Use-Case nennt, sonst sag, dass die Quelle es offen lässt. Berücksichtige alle Marktrollen (NB, LF, MSB). Gib keine Zwischenschritte aus."
-- Wissen: Gerade erstellte Wissensbasis auswählen
-- <mark>Wichtig:</mark> Standardmäßig wird von allen Modellen auf die hinterlegten Wissensbasen/Dateien zugegriffen, auch wenn in der Modell-Konfiguration unter *Wissen* `keine` ausgewählt ist. Zur Verhinderung der Nutzung muss unter *Eingebaute Werkzeuge* der Zugriff auf *Notizen*, *Wissenspeicher* und ggf. auch *Erinnerungen* und *Chatverlauf* deaktiviert werden. 
+- Wissen: Gerade erstellte Wissensbasis auswählen 
+
+**Wichtig**: Standardmäßig wird von allen Modellen auf die hinterlegten Wissensbasen/Dateien zugegriffen, auch wenn in der Modell-Konfiguration unter *Wissen* `keine` ausgewählt ist. Zur Verhinderung der Nutzung muss unter *Eingebaute Werkzeuge* der Zugriff auf *Notizen*, *Wissenspeicher* und ggf. auch *Erinnerungen* und *Chatverlauf* deaktiviert werden. 
 
 ### Token Consumption analysieren
 
